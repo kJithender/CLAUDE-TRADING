@@ -2873,3 +2873,21 @@ No trades planned.
 - SPY closes (Alpaca): 11-20 695.62, 11-23 720.65, 11-24 717.13, 11-25 715.73, 11-27 728.32 -> week +4.70%.
 - WebSearch (11-27) found no dated Thanksgiving-week recaps; only an 11-13 AP note (S&P +2.5% that week). Macro drivers for 11-23..27 unverified. Last known 10yr ~4.83% (11-25), Oct PCE 3.8% y/y, Dec hike priced (from prior premarkets).
 - No held positions to research. No new leader names could be verified; watchlist rebuild deferred to Mon 11-30 premarket.
+
+## Pre-market 2026-11-30 (Monday)
+
+- Guards: paper endpoint OK; no prior `_lock`; control ACTIVE, no NOTE/QUERY. Clock: market closed, opens 09:30 ET.
+- Account (live): equity USD 98,860.71 = cash, 0 positions, 0 orders (stop audit / thesis contracts / A-B-C review: N/A, nothing held). HWM 100,322.08, drawdown 1.46% - breaker not triggered.
+- Market (WebSearch, 11-30): S&P futures ~+0.4-0.6%, Nasdaq-100 futures ~+0.8-1.2% (CNBC, TLDR, Stocktwits; figures vary by time). S&P fell into correction earlier in Nov, then +5.7% last week (best week since Apr 2025). Nov jobs report due Friday 12-04.
+- Yield gate (dated, 11-27 close): 10yr 4.93-4.94% (Trading Economics, Mortgage News Daily, Investing.com), up from 4.85%; well above 4.75% new-buy gate (Nov 13 peak 5.15%). Gate remains BREACHED, so no new buys.
+- Watchlist rebuild: not completed this run. Alpaca bars call returned null without explicit start/end; no candidate has been vetted (SMA/ATR/earnings date). To do: pull explicit-date bars for leaders and add date-added + catalyst expiry.
+- Cash-drag: staying 100% cash is a decision: yield gate verified breached (4.94% vs 4.75%), one-week 5.7% bounce unconfirmed after a correction, December hike priced, jobs report Friday, no vetted candidates.
+
+No trades planned.
+
+```json
+{
+  "plan_date": "2026-11-30",
+  "trades": []
+}
+```
