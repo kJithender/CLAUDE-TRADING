@@ -2178,3 +2178,6 @@ Market open (half-day). 100% cash, no positions, no orders; no cuts, no stop aud
 
 ## 2026-11-28 midday
 Market closed at run time (clock is_open=false, 19:08 ET Fri 11-27; next_open 2026-11-30 09:30 ET — weekend). No positions, no open orders; stop audit n/a. No action.
+
+## 2026-11-30 market-open
+- Guards: paper OK, lock free, control ACTIVE. Clock is_open=false (08:35 ET at run time) -> market closed, no action. Plan for 2026-11-30 has no trades. 0 positions, 0 orders, stop audit N/A. Equity 98,860.71 all cash.
