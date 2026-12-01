@@ -2893,3 +2893,20 @@ No trades planned.
 ```
 
 EXECUTED: 2026-11-30T13:36Z (no trades; market closed at run time, empty plan)
+
+## Pre-market 2026-12-01 (Tuesday)
+
+- Guards: paper endpoint OK; prior `_lock` was `{}`; control ACTIVE, no NOTE/QUERY. Clock: market closed, opens 09:30 ET.
+- Account (live): equity USD 98,860.71 = cash, 0 positions, 0 orders (stop audit / thesis contracts N/A; not Monday). HWM 100,322.08, drawdown 1.46% - breaker not triggered.
+- Market: WebSearch found no dated 12-01 futures/yield coverage. SPY 11-30 close 732.13 (Alpaca). Last verified 10yr 4.93-4.94% (11-27), above the 4.75% new-buy gate; no newer data, gate treated as breached. Jobs report Fri 12-04.
+- Watchlist rebuild still not done; no candidate vetted (SMA/ATR/earnings).
+- Cash-drag: staying 100% cash is a decision: yield gate breached/unverified, no vetted candidates, hike priced, jobs report Friday.
+
+No trades planned.
+
+```json
+{
+  "plan_date": "2026-12-01",
+  "trades": []
+}
+```
