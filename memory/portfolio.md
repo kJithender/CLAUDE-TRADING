@@ -1,5 +1,7 @@
 # Portfolio Snapshot
 
+**Last updated:** 2026-12-01 ~11:43 ET (midday) - unchanged: equity USD 98,860.71, 100% cash, no positions/orders. No shock.
+
 **Last updated:** 2026-11-30 ~14:51 ET (close) - unchanged: equity USD 98,860.71, 100% cash, no positions/orders, no exits to reconcile. Today P/L 0.00%. SPY ~733.00 (+0.64% today; -1.70% since inception anchor 745.665). Bull -1.139% vs SPY -1.70% = +0.56pp. HWM 100,322.08, drawdown 1.46% (breaker not near). Sector: Cash 100%. Control ACTIVE. Market context: tech/memory-chip led rebound continues after Friday's +1.6% session; S&P still ~3% below Oct 30 close. Aggro snapshot stale (last 2026-06-23, -7.1%).
 
 **Last updated:** 2026-11-30 ~11:43 ET (midday) - unchanged: equity USD 98,860.71, 100% cash, no positions/orders. No shock.
