@@ -2910,3 +2910,21 @@ No trades planned.
   "trades": []
 }
 ```
+
+## Pre-market 2026-12-02 (Wednesday)
+
+- Guards: paper endpoint OK; prior `_lock` (aggro-market-open) expired 12:07Z, took lock at 12:12Z; control ACTIVE, no NOTE/QUERY. Clock: market closed, opens 09:30 ET.
+- Account (live): equity USD 98,860.71 = cash, 0 positions, 0 orders (stop audit / thesis contracts N/A; not Monday). HWM 100,322.08, drawdown 1.46% - breaker not triggered.
+- Market (WebSearch, 12-02, outlets disagree): S&P futures ~flat (+0.02%), Dow +0.12%, Nasdaq-100 -0.07% to -1% on Marvell soft outlook; Brent ~USD 95. 10yr closed 5.066% on 12-01 (+11-14bp on hot ISM manufacturing and JOLTS), back above 5%. Rate futures ~94% for a 25bp hike next week. Jobs report Fri 12-04.
+- Yield gate: 5.07% vs 4.75% new-buy gate, BREACHED and widening. No new buys.
+- Watchlist rebuild still not done; no candidate vetted.
+- Cash-drag: staying 100% cash is a decision: yield gate breached at 5.07%, hike ~94% priced for next week, oil near 95, chip guidance weak, jobs report Friday, no vetted candidates.
+
+No trades planned.
+
+```json
+{
+  "plan_date": "2026-12-02",
+  "trades": []
+}
+```
