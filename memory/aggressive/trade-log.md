@@ -1,2 +1,1 @@
-
-2026-09-04: No trades, stale plan from 2026-06-23
+2026-12-02: No trades, stale plan (no plan for today)
