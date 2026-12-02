@@ -2193,3 +2193,6 @@ Market open, paper OK, control ACTIVE. 100% cash (98,860.71), no positions, no o
 
 ## 2026-12-02 market-open
 - Guards: paper OK, lock free, control ACTIVE. Clock is_open=false (08:35 ET, fired early) -> market closed, no action. Plan 2026-12-02 has no trades. 0 positions, 0 open orders; stop audit N/A. Equity 98,860.71 all cash.
+
+## 2026-12-02 midday
+Market open, control ACTIVE. Equity USD 98,860.71 = last_equity, 100% cash, no positions, no open orders. Stop audit: nothing to protect. No action.
