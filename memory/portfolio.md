@@ -1,5 +1,7 @@
 # Portfolio Snapshot
 
+**Last updated:** 2026-12-02 ~14:51 ET (close) - unchanged: equity USD 98,860.71, 100% cash, no positions/orders, no exits to reconcile. Today P/L 0.00%. SPY 740.07 (+0.12% today; -0.75% since inception anchor 745.665). Bull -1.139% vs SPY -0.75% = Bull is behind SPY by 0.39pp (lead flipped). HWM 100,322.08, drawdown 1.46% (breaker not near). Sector: Cash 100%. Control ACTIVE. Market context: not searched (prior searches returned only stale results). Aggro snapshot stale (2026-06-23).
+
 **Midday 2026-12-02 ~11:42 ET:** unchanged - equity USD 98,860.71, 100% cash, no positions/orders. No action.
 
 **Last updated:** 2026-12-01 ~14:50 ET (close) - unchanged: equity USD 98,860.71, 100% cash, no positions/orders, no exits to reconcile. Today P/L 0.00%. SPY 739.23 at ~14:50 ET (+0.85% today; -0.86% since inception anchor 745.665). Bull -1.139% vs SPY -0.86% = +0.28pp (lead narrowing as SPY rallies). HWM 100,322.08, drawdown 1.46% (breaker not near). Sector: Cash 100%. Control STATUS ACTIVE. Market context: WebSearch returned only 2025 results for this date, so no verified 2026 close context. Aggro portfolio.md is stale (last snapshot 2026-06-23) so no AGGRO figure. Monthly archive of logs skipped (logs unordered, risk of mangling); flag for weekly review.
