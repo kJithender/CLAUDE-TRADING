@@ -214,3 +214,14 @@ _Purged (carried from 2026-06-19 weekly review — still not near-term candidate
 
 ## 2026-11-20 watchlist hygiene
 All prior watchlist entries (NVDA, LLY, PWR, MSFT, COST, LRCX, SHOP etc.) have expired catalysts (>4 weeks, dated July/Aug) and are **purged as stale**. Rebuild at 2026-11-23 pre-market with date-added + catalyst expiry. Proposed: 7% trail once +5%.
+
+
+## 2026-12-04 watchlist (rebuilt in weekly review; ALL UNVETTED - must pass SMA / valuation / earnings-window / 10yr gates before any buy)
+| Name | Date added | Catalyst | Catalyst expiry |
+|---|---|---|---|
+| PANW | 2026-12-04 | Cybersecurity group rally this week (~+25% weekly per Investing.com roundup); pullback entry only, extended now | 2027-01-02 |
+| CRWD | 2026-12-04 | Same cybersecurity strength (~+21% weekly); pullback entry only | 2027-01-02 |
+| ULTA | 2026-12-04 | +6.3% on 12-04 in a down tape (relative strength, S&P top gainer) | 2026-12-31 |
+| V | 2026-12-04 | Former conviction-A holding; defensive payments quality, rebuy candidate if tape stabilizes | 2027-01-02 |
+| LLY | 2026-12-04 | Former conviction-A holding; GLP-1 growth, non-AI-beta | 2027-01-02 |
+Purge rule: any name with no trigger by its expiry, or 4 weeks (2027-01-01), is removed at that week's review. NVDA/AMD excluded: -8% on 12-04 on AI-capex fears, falling-knife.

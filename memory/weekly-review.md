@@ -2,6 +2,40 @@
 
 _Written every Friday by the weekly-review routine. Newest at the top._
 
+## Week ending 2026-12-04 (Friday; 5 trading days Mon Nov 30 – Fri Dec 4)
+
+- **Bull return (week):** 0.00% (equity USD 98,860.71 flat, 100% cash, no positions all week)
+- **SPY return (week):** about -0.20% (728.32 on 11-27 -> 726.89 at 15:33 ET 12-04; Friday was a ~-1.3% to -1.6% risk-off day, final close may differ)
+- **Result:** Bull **beat** SPY by ~0.2pp, by default (cash).
+- **Since inception (2026-07-01, USD 100,000 / SPY 745.665):** Bull -1.139% vs SPY about -2.52% = **~+1.4pp ahead** (close routine journaled +1.08pp from a different SPY print; direction agrees)
+- **HWM:** USD 100,322.08 | drawdown -1.46% (breaker not triggered)
+- **Grade:** C (process). Rules obeyed, journals daily, no lock aborts, nothing unprotected, and the 10yr gate was checked with dated figures (5.08% on 12-04 premarket). BUT the watchlist rebuild ordered for 11-30 did not happen, again: 4th straight week with zero pipeline work and 0/3 slots used.
+
+### Trade statistics (unchanged: 8 closed trades, no exits since 10-13 - small sample)
+Win rate 25% (2/8); avg win +3.56% / avg loss -4.94%; profit factor ~0.24 (sum of % returns); winners held ~57d vs losers ~24d. trades.jsonl (24 lines) and closed-trades.md agree at 8 closed. Repeated lesson: entries rarely follow through; 10% trails give back slow winners. Too few trades to over-read.
+
+### Process audit
+- **Cash drag:** 100% cash all week, vs 25-40% target band; 0/3 weekly slots. Daily journals cite the yield gate (10yr 5.08% > 4.75%), a hike priced for 12-09, and the 12-04 jobs report. Justified this week on macro (Friday: November payrolls -6K vs +90K expected, S&P -1.3%+, NVDA -8%, AMD -8% on OpenAI/AI-capex fears; 10yr ~4.99%). Not justified: still no candidate list, so even a gate flip would find nothing to buy.
+- **Gate note:** the 4.75% 10yr gate was set when yields were ~4.6%. At ~5.0% for weeks it is a de facto permanent halt. That is a human-level strategy call; I flag it, I do not relax it. Cautious guardrails unchanged.
+- **Sector exposure:** none (cash).
+- **Stop discipline:** nothing held; no violations; no unlogged exits.
+- **Control:** ACTIVE, no NOTE/QUERY. CROSS_BULL_LEARNING blank.
+
+### What worked
+- Capital preserved through another AI-led selloff day; broker/memory reconciled; clean routine run.
+
+### What didn't
+- Watchlist still not rebuilt after two explicit "non-negotiable" instructions. Fixed in this review (see strategy.md "2026-12-04 watchlist"), so the Monday premarket has real names to vet.
+
+### Adjustments
+- Dated watchlist now exists (strategy.md). Monday 12-07 premarket vets it; Fed decision 12-09 is the next macro catalyst, so no entries before the decision unless a name clears every gate and yield is freshly <=4.75%.
+- If the 10yr stays >4.75% through the 12-09 FOMC, the next monthly review should recommend to the human whether the fixed gate should be re-based (e.g. to a trend/relative rule). No rule changed here.
+
+### From Aggressive Bull
+No new data: memory/aggressive/ last updated 2026-06-23; account still not trading. Comparison skipped; AGGRO is not ahead by >5pp; counter stays 0; CROSS_BULL_LEARNING stays blank.
+
+---
+
 ## Week ending 2026-11-27 (Friday; Thanksgiving week, 4 trading days Mon Nov 23 – Fri Nov 27, Fri half-day)
 
 - **Bull return (week):** 0.00% (equity USD 98,860.71 flat, 100% cash, no positions all week)

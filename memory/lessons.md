@@ -319,3 +319,7 @@ Memory ended 2026-08-21 while Alpaca shows four later exits (LLY 08-28, V 09-02,
 ## 2026-11-27 (weekly review)
 - Staying 100% cash is not a strategy: it beat SPY by 8.4pp in the 11-16 week and lagged by 4.7pp in the 11-23 week. A gate left "unverified" defaults to doing nothing; verify the 10yr from a dated source every premarket, and build the watchlist when told to.
 - From Aggressive Bull: no usable data (stale since June, broken credentials); nothing to learn or adopt. Counter 0.
+
+## 2026-12-04 (weekly review)
+- A watchlist rebuild was ordered twice and skipped twice; the weekly review built it itself. Rule: if a "must do Monday" item slips, the next routine that notices does it immediately rather than deferring again.
+- 100% cash for 4+ weeks while the 10yr sits ~5.0% against a 4.75% gate: gate is effectively a standing halt; flagged to human for a re-base decision (no guardrail relaxed). From Aggressive Bull: no data (inactive since June).
