@@ -2945,3 +2945,20 @@ No trades planned.
 }
 ```
 EXECUTED: 2026-12-03T13:37Z (no trades; market closed at run time 08:37 ET, empty plan)
+
+## Pre-market 2026-12-04 (Friday)
+
+- Guards: paper endpoint OK; prior `_lock` (close 12-03) expired, took lock 12:12Z; control ACTIVE, no NOTE/QUERY. Clock: market closed, opens 09:30 ET.
+- Account (live): equity USD 98,860.71 = cash, 0 positions, 0 orders (stop audit / thesis contracts N/A; not Monday). HWM 100,322.08, drawdown 1.46% - breaker not triggered. Sector: Cash 100%.
+- Yield gate (tradingeconomics, 12-04): 10yr 5.08%, -0.02 vs prior session. 4.75% new-buy gate BREACHED.
+- Market: no dated 12-04 futures coverage found. Nov jobs report due 08:30 ET today; hike next week was base case (12-02 notes).
+- Cash-drag: staying 100% cash is a decision: yield gate breached at 5.08%, hike priced, jobs report today, no vetted watchlist candidates (rebuild still outstanding).
+
+No trades planned.
+
+```json
+{
+  "plan_date": "2026-12-04",
+  "trades": []
+}
+```
