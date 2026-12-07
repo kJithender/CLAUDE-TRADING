@@ -2210,3 +2210,6 @@ Market closed at run time (fired early), plan empty. No trades. Equity USD 98,86
 
 ### 2026-12-07 market-open
 Market closed (clock 08:35 ET, is_open=false; routine fired before the open). No action. Premarket plan: no trades, 100% cash, no positions/orders, so no stop audit needed. Control STATUS ACTIVE.
+
+## 2026-12-07 Midday
+Market open. No positions, no open orders, no action. Equity USD 98,860.71 (flat vs last_equity). Control: ACTIVE, no NOTE.
