@@ -2963,3 +2963,20 @@ No trades planned.
 }
 ```
 EXECUTED: 2026-12-04T13:35:38Z (no trades; market closed at run time 08:35 ET, empty plan)
+
+## Pre-market 2026-12-07 (Monday)
+
+- Guards: paper endpoint OK; prior `_lock` was `{}`, took lock; control ACTIVE, no NOTE/QUERY. Clock: market closed, opens 09:30 ET.
+- Account (live): equity USD 98,860.71 = cash, 0 positions (stop audit / thesis contracts / Monday A-B-C re-rank N/A - nothing held). HWM 100,322.08, drawdown 1.46% - breaker not triggered. Sector: Cash 100%.
+- Market (12-06/07): S&P futures about -0.25%, Nasdaq-100 about -0.4/-0.5% Sunday evening (CNBC, Investing.com); Nvidia probe deepening, caution ahead of Fed. Fed decision Wed 12-09, hike of 25bp ~94% priced (CME); CPI Thu 12-10. Nov payrolls -6K (12-04).
+- Yield gate: 10yr about 5.02-5.04% (12-04/12-07, sources differ slightly). 4.75% new-buy gate BREACHED.
+- Cash-drag: staying 100% cash is a decision: yield gate breached, hike + CPI this week, AI/chip selloff and Nvidia probe, no vetted watchlist candidates.
+
+No trades planned.
+
+```json
+{
+  "plan_date": "2026-12-07",
+  "trades": []
+}
+```

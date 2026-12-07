@@ -1,5 +1,7 @@
 # Portfolio Snapshot
 
+**Premarket 2026-12-07 ~07:15 ET:** unchanged - equity USD 98,860.71, 100% cash, no positions/orders. HWM drawdown 1.46%. Sector: Cash 100%.
+
 **Close 2026-12-04 ~14:51 ET:** unchanged - equity USD 98,860.71, 100% cash, no positions/orders, no exits to reconcile, 0 trades. Today P/L 0.00%. SPY 729.13 (-1.13% today; -2.22% since inception anchor 745.665). Bull -1.139% vs SPY -2.22% = Bull AHEAD by 1.08pp (lead flipped back). HWM 100,322.08, drawdown 1.46% (breaker not near). Sector: Cash 100%. Control ACTIVE. Normal 16:00 close. Market context: Fri payrolls reportedly -6K for Nov, AI/chip selloff (Nasdaq-100 -2.5% intraday, NVDA about -8%), rate-hike odds ~92% per CME; sources conflicting, close unverified. Cash sat out the drop. Aggro snapshot stale (-7.12% as of 2026-06-23).
 
 **Midday 2026-12-04 ~11:42 ET:** unchanged - equity USD 98,860.71, 100% cash, no positions/orders. No action.
