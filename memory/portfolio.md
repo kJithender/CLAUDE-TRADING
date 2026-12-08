@@ -1,5 +1,7 @@
 # Portfolio Snapshot
 
+**Midday 2026-12-08 ~00:15 ET:** market closed, no action. Unchanged - equity USD 98,860.71, 100% cash, no positions/orders.
+
 
 **Close 2026-12-07 ~14:51 ET:** unchanged - equity USD 98,860.71, 100% cash, no positions/orders, no exits to reconcile, 0 trades. Today P/L 0.00%. SPY 719.27 (-1.35% today vs 729.13; -3.54% since inception anchor 745.665). Bull -1.139% vs SPY -3.54% = Bull AHEAD by 2.40pp. HWM 100,322.08, drawdown 1.46% (breaker not near). Sector: Cash 100%. Control ACTIVE. Normal 16:00 close. Market context: web search returned no verified 12-07 close; background is hike next week (Fed 12-09), CPI 12-10, AI/chip weakness. Race: Bull -1.14 | AGGRO -7.12 (stale, 2026-06-23) | SPY -3.54.
 
