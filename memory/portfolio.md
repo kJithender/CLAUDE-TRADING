@@ -864,3 +864,5 @@ _Prior-account performance (2026-05-21 to 2026-06-23, superseded by the reset): 
 - Cash: ~$100,800
 - Both positions within risk bands. No action taken.
 - Stop audit passed — all positions protected.
+
+**Midday 2026-12-08 11:42 ET:** market open, equity USD 98,860.71, 100% cash, no positions/orders. No action.
