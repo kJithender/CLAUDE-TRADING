@@ -2980,3 +2980,20 @@ No trades planned.
   "trades": []
 }
 ```
+
+## Pre-market 2026-12-08 (Tuesday)
+
+- Guards: paper endpoint OK; prior `_lock` (midday, expired 05:22Z) stale, took lock; control ACTIVE, no NOTE/QUERY. Clock: market closed, opens 09:30 ET.
+- Account (live): equity USD 98,860.71 = cash, 0 positions, 0 orders (stop audit / thesis contracts N/A; not Monday). HWM 100,322.08, drawdown 1.46% - breaker not triggered. Sector: Cash 100%.
+- Market (WebSearch 12-08): S&P futures about +0.3-0.4% after Monday's -1.02% (S&P ~7,222) on Nvidia-led tech selloff. FOMC 12-08/09, 25bp hike (to 4.00-4.25%) ~95% priced (CME); Deutsche expects a second hike soon. CPI Thu 12-10. PCE 3.8% y/y.
+- Yield gate: 10yr 4.998% (CNBC, 12-08 01:35 ET). 4.75% new-buy gate BREACHED.
+- Cash-drag: staying 100% cash is a decision: yield gate breached, Fed hike tomorrow, CPI Thursday, tech selloff, no vetted candidates. Human re-base decision on gate still pending.
+
+No trades planned.
+
+```json
+{
+  "plan_date": "2026-12-08",
+  "trades": []
+}
+```

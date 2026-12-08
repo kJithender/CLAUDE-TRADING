@@ -1,5 +1,7 @@
 # Portfolio Snapshot
 
+**Premarket 2026-12-08 ~07:15 ET:** unchanged - equity USD 98,860.71, 100% cash, no positions/orders. HWM drawdown 1.46%. Sector: Cash 100%.
+
 **Midday 2026-12-08 ~00:15 ET:** market closed, no action. Unchanged - equity USD 98,860.71, 100% cash, no positions/orders.
 
 
