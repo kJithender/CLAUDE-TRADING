@@ -2218,3 +2218,6 @@ Market closed (clock 08:35 ET, is_open=false; routine fired before the open). No
 
 ## 2026-12-07 Midday
 Market open. No positions, no open orders, no action. Equity USD 98,860.71 (flat vs last_equity). Control: ACTIVE, no NOTE.
+
+## 2026-12-08 market-open
+- Clock is_open=false at 08:35 ET (run fired early). Plan for 2026-12-08 is empty anyway. No trades; market closed, no action. 0 positions, 0 orders (stop audit N/A).
