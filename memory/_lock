@@ -1,5 +1,5 @@
 {
-  "routine": "market-open",
-  "started": "2027-01-01T20:58:00Z",
-  "expires": "2027-01-01T21:06:00Z"
+  "routine": "close",
+  "started": "2027-01-02T00:55:00Z",
+  "expires": "2027-01-02T01:03:00Z"
 }
